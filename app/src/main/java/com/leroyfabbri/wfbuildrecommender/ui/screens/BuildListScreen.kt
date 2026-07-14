@@ -66,7 +66,7 @@ fun BuildListScreen(
         drawerContent = {
             ModalDrawerSheet {
                 Text(
-                    "Warframe Build Manager",
+                    "Warframe Build Recommender",
                     style = MaterialTheme.typography.titleMedium,
                     modifier = Modifier.padding(16.dp)
                 )

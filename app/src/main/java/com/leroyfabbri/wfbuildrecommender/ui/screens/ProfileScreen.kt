@@ -72,7 +72,7 @@ fun ProfileScreen(
                         style = MaterialTheme.typography.titleMedium
                     )
                     Text(
-                        "Account Warframe Build Manager",
+                        "Account Warframe Build Recommender",
                         style = MaterialTheme.typography.bodySmall
                     )
                 }
