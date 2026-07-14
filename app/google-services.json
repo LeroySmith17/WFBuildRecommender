@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702708965779",
+    "project_id": "wfbuilds-65bb8",
+    "storage_bucket": "wfbuilds-65bb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702708965779:android:0b64692d76aa413f830866",
+        "android_client_info": {
+          "package_name": "com.leroyfabbri.wfbuildrecommender"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjwXJMChGjzUDsuUpLRhpe10vFbcGD-IA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
